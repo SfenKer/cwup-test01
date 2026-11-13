@@ -1,0 +1,6 @@
+id,klient_id,pracownik_id,data_zamowienia,status
+459,114,15,2025-11-13,nowe
+860,8,2,2025-11-13,anulowane
+30,172,1,2025-11-14,nowe
+80,23,5,2025-11-14,wyslane
+98,35,13,2025-11-14,anulowane

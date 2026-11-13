@@ -1,0 +1,13 @@
+id,kod,typ,stacja_id,stawka_godzinowa,data_zakupu,dostepny
+1,R-101,miejski,1,8.00,2025-03-01,True
+2,R-102,miejski,1,8.00,2025-03-01,False
+3,R-103,elektryczny,2,18.00,2025-04-12,True
+4,R-104,trekkingowy,3,12.00,2025-05-08,True
+5,R-105,górski,4,14.00,2025-06-16,True
+6,R-106,miejski,5,8.00,2025-07-05,True
+7,R-107,składany,6,10.00,2025-08-22,False
+8,R-108,miejski,7,8.00,2025-09-10,True
+9,R-109,elektryczny,8,18.00,2026-02-15,True
+10,R-110,górski,9,14.00,2026-03-11,False
+11,R-111,trekkingowy,10,12.00,2026-03-20,True
+12,R-112,elektryczny,10,18.00,2026-04-09,True

@@ -1,0 +1,28 @@
+Table produkty {
+  id integer [pk, increment]
+  nazwa varchar(150) [not null]
+  kategoria_id integer [not null]
+  cena numeric(10,2) [not null]
+  ilosc_magazyn integer [not null, default: 0]
+  data_dodania date [not null, default: `CURRENT_DATE`]
+  Note: 'Istniejąca tabela sklepu'
+}
+
+Table zestawy {
+  id integer [pk, increment]
+  nazwa varchar(100) [not null, unique]
+  opis text
+}
+
+Table zestawy_produkty {
+  zestaw_id integer [not null]
+  produkt_id integer [not null]
+  ilosc integer [not null, default: 1, note: 'Wartość dodatnia']
+
+  indexes {
+    (zestaw_id, produkt_id) [pk]
+  }
+}
+
+Ref: zestawy_produkty.zestaw_id > zestawy.id [delete: cascade]
+Ref: zestawy_produkty.produkt_id > produkty.id
